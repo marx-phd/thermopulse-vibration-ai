@@ -1,0 +1,12 @@
+{
+  "detected_peaks": [
+    {
+      "frequency_hz": 120.0,
+      "energy_magnitude_g": 2.538
+    },
+    {
+      "frequency_hz": 60.0,
+      "energy_magnitude_g": 0.821
+    }
+  ]
+}
